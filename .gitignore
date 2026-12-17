@@ -1,0 +1,24 @@
+# Local builds, debug signing and toolchains
+/build/
+/local.properties
+/sdk/
+*.apk
+*.aab
+*.idsig
+*.class
+*.dex
+*.jks
+*.keystore
+*.p12
+*.pass
+*.dpapi
+*.pem
+*.key
+*.properties.local
+*.log
+*.dump
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
